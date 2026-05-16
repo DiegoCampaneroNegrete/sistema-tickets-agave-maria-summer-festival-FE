@@ -16,10 +16,10 @@ export const LABELS = {
 };
 
 export const PRODUCTS = [
-  { id: "1", name: "Pulque Natural", price: 100 },
-  { id: "2", name: "Pulque Curado", price: 120 },
-  { id: "3", name: "Pocima", price: 150 },
-  { id: "4", name: "Tejuichela", price: 100 },
-  { id: "5", name: "Pulque Natural Descuento", price: 90 },
-  { id: "6", name: "Pulque Curado Descuento", price: 110 },
+  { id: "1", name: "Pulque 1/2 L", price: 70 },
+  { id: "2", name: "Pulque 1 L", price: 120 },
+  { id: "3", name: "Pocima", price: 180 },
+  { id: "4", name: "TejuYchela", price: 120 },
+  { id: "5", name: "2 Chelas", price: 90 },
+  { id: "6", name: "Pulque (Termo) Descuento", price: 110 },
 ];
